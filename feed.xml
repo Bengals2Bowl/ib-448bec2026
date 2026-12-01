@@ -12,6 +12,14 @@
     <itunes:category text="Technology"/>
     <link>https://bengals2bowl.github.io/ib-448bec2026/</link>
     <item>
+      <title>The Industry Brief: Tuesday, December 1, 2026</title>
+      <description>Copilot licensing, an Authenticator crash, exploited web server flaws, new AWS contact center and office tools, Nvidia, Anthropic and a US ban on RETN.</description>
+      <pubDate>Tue, 01 Dec 2026 11:00:00 +0000</pubDate>
+      <guid isPermaLink="false">industry-brief-2026-12-01</guid>
+      <enclosure url="https://bengals2bowl.github.io/ib-448bec2026/audio/2026-12-01.mp3" length="1912896" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Industry Brief: Monday, November 30, 2026</title>
       <description>Windows Server 2028 drops WSUS, an easyDNS breach, trojanized Windows tools, Amazon chip sales, network gear delays, a smartphone forecast and today's deadlines.</description>
       <pubDate>Mon, 30 Nov 2026 11:00:00 +0000</pubDate>
