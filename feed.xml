@@ -12,6 +12,14 @@
     <itunes:category text="Technology"/>
     <link>https://bengals2bowl.github.io/ib-448bec2026/</link>
     <item>
+      <title>The Industry Brief: Saturday, December 5, 2026</title>
+      <description>Conga's partial recovery, a French bank breach, what's broken now, Nvidia's late filing and control weaknesses, Claude on-premises through AWS, and a Microsoft SMTP deadline.</description>
+      <pubDate>Sat, 05 Dec 2026 11:00:00 +0000</pubDate>
+      <guid isPermaLink="false">industry-brief-2026-12-05</guid>
+      <enclosure url="https://bengals2bowl.github.io/ib-448bec2026/audio/2026-12-05.mp3" length="2006352" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Industry Brief: Friday, December 4, 2026</title>
       <description>Conga partly restored, Woolworths and DoorDash breaches, what's broken now, Nvidia testimony, proposed tariffs, Nutanix Element and Microsoft partner changes.</description>
       <pubDate>Fri, 04 Dec 2026 11:00:00 +0000</pubDate>
