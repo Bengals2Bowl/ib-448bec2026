@@ -12,6 +12,14 @@
     <itunes:category text="Technology"/>
     <link>https://bengals2bowl.github.io/ib-448bec2026/</link>
     <item>
+      <title>The Industry Brief: Sunday, December 6, 2026</title>
+      <description>Conga restores Contracts and Sign, Microsoft 365 rogue device campaign, Woolworths and other open incidents, Chrome P-256 change, and AWS MSP program changes.</description>
+      <pubDate>Sun, 06 Dec 2026 11:00:00 +0000</pubDate>
+      <guid isPermaLink="false">industry-brief-2026-12-06</guid>
+      <enclosure url="https://bengals2bowl.github.io/ib-448bec2026/audio/2026-12-06.mp3" length="1884384" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Industry Brief: Saturday, December 5, 2026</title>
       <description>Conga's partial recovery, a French bank breach, what's broken now, Nvidia's late filing and control weaknesses, Claude on-premises through AWS, and a Microsoft SMTP deadline.</description>
       <pubDate>Sat, 05 Dec 2026 11:00:00 +0000</pubDate>
