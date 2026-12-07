@@ -12,6 +12,14 @@
     <itunes:category text="Technology"/>
     <link>https://bengals2bowl.github.io/ib-448bec2026/</link>
     <item>
+      <title>The Industry Brief: Monday, December 7, 2026</title>
+      <description>Conga and Woolworths updates, Standard Chartered outage, Veeam console attacks, Nvidia, NSA and AI cryptography, and Ingram Micro share sale.</description>
+      <pubDate>Mon, 07 Dec 2026 11:00:00 +0000</pubDate>
+      <guid isPermaLink="false">industry-brief-2026-12-07</guid>
+      <enclosure url="https://bengals2bowl.github.io/ib-448bec2026/audio/2026-12-07.mp3" length="2165760" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Industry Brief: Sunday, December 6, 2026</title>
       <description>Conga restores Contracts and Sign, Microsoft 365 rogue device campaign, Woolworths and other open incidents, Chrome P-256 change, and AWS MSP program changes.</description>
       <pubDate>Sun, 06 Dec 2026 11:00:00 +0000</pubDate>
@@ -241,14 +249,6 @@
       <pubDate>Sun, 08 Nov 2026 11:00:00 +0000</pubDate>
       <guid isPermaLink="false">industry-brief-2026-11-08</guid>
       <enclosure url="https://bengals2bowl.github.io/ib-448bec2026/audio/2026-11-08.mp3" length="1584864" type="audio/mpeg"/>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>The Industry Brief: Saturday, November 7, 2026</title>
-      <description>Daily briefing on IT managed-service-provider (MSP) news.</description>
-      <pubDate>Sat, 07 Nov 2026 11:00:00 +0000</pubDate>
-      <guid isPermaLink="false">industry-brief-2026-11-07</guid>
-      <enclosure url="https://bengals2bowl.github.io/ib-448bec2026/audio/2026-11-07.mp3" length="1101600" type="audio/mpeg"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
