@@ -12,6 +12,14 @@
     <itunes:category text="Technology"/>
     <link>https://bengals2bowl.github.io/ib-448bec2026/</link>
     <item>
+      <title>The Industry Brief: Tuesday, December 8, 2026</title>
+      <description>Microsoft's new on-premises pricing, calls of a memory price peak, Webroot and Carbonite sold, AI contract overpayment, and Salesforce agent controls.</description>
+      <pubDate>Tue, 08 Dec 2026 11:00:00 +0000</pubDate>
+      <guid isPermaLink="false">industry-brief-2026-12-08</guid>
+      <enclosure url="https://bengals2bowl.github.io/ib-448bec2026/audio/2026-12-08.mp3" length="2284128" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Industry Brief: Monday, December 7, 2026</title>
       <description>Conga and Woolworths updates, Standard Chartered outage, Veeam console attacks, Nvidia, NSA and AI cryptography, and Ingram Micro share sale.</description>
       <pubDate>Mon, 07 Dec 2026 11:00:00 +0000</pubDate>
@@ -241,14 +249,6 @@
       <pubDate>Mon, 09 Nov 2026 11:00:00 +0000</pubDate>
       <guid isPermaLink="false">industry-brief-2026-11-09</guid>
       <enclosure url="https://bengals2bowl.github.io/ib-448bec2026/audio/2026-11-09.mp3" length="2002464" type="audio/mpeg"/>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>The Industry Brief: Sunday, November 8, 2026</title>
-      <description>Daily briefing on IT managed-service-provider (MSP) news.</description>
-      <pubDate>Sun, 08 Nov 2026 11:00:00 +0000</pubDate>
-      <guid isPermaLink="false">industry-brief-2026-11-08</guid>
-      <enclosure url="https://bengals2bowl.github.io/ib-448bec2026/audio/2026-11-08.mp3" length="1584864" type="audio/mpeg"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
