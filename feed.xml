@@ -12,6 +12,14 @@
     <itunes:category text="Technology"/>
     <link>https://bengals2bowl.github.io/ib-448bec2026/</link>
     <item>
+      <title>The Industry Brief: Wednesday, December 9, 2026</title>
+      <description>Cloudflare raises R2 storage 23%, Ingram adds SentinelOne, Nvidia supply tilts to U.S. buyers, Microsoft wants AI rules, and a Microsoft MSP roll-up grows.</description>
+      <pubDate>Wed, 09 Dec 2026 11:00:00 +0000</pubDate>
+      <guid isPermaLink="false">industry-brief-2026-12-09</guid>
+      <enclosure url="https://bengals2bowl.github.io/ib-448bec2026/audio/2026-12-09.mp3" length="2119392" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Industry Brief: Tuesday, December 8, 2026</title>
       <description>Microsoft's new on-premises pricing, calls of a memory price peak, Webroot and Carbonite sold, AI contract overpayment, and Salesforce agent controls.</description>
       <pubDate>Tue, 08 Dec 2026 11:00:00 +0000</pubDate>
@@ -241,14 +249,6 @@
       <pubDate>Tue, 10 Nov 2026 11:00:00 +0000</pubDate>
       <guid isPermaLink="false">industry-brief-2026-11-10</guid>
       <enclosure url="https://bengals2bowl.github.io/ib-448bec2026/audio/2026-11-10.mp3" length="1735920" type="audio/mpeg"/>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>The Industry Brief: Monday, November 9, 2026</title>
-      <description>Daily briefing on IT managed-service-provider (MSP) news.</description>
-      <pubDate>Mon, 09 Nov 2026 11:00:00 +0000</pubDate>
-      <guid isPermaLink="false">industry-brief-2026-11-09</guid>
-      <enclosure url="https://bengals2bowl.github.io/ib-448bec2026/audio/2026-11-09.mp3" length="2002464" type="audio/mpeg"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
