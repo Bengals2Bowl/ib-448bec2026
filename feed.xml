@@ -12,6 +12,14 @@
     <itunes:category text="Technology"/>
     <link>https://bengals2bowl.github.io/ib-448bec2026/</link>
     <item>
+      <title>The Industry Brief: Friday, December 18, 2026</title>
+      <description>IDC's techflation survey, Micron's record memory quarter, Accenture's managed services results, Microsoft's extended partner offers, and the Lutnick hearing on Nvidia chips.</description>
+      <pubDate>Fri, 18 Dec 2026 11:00:00 +0000</pubDate>
+      <guid isPermaLink="false">industry-brief-2026-12-18</guid>
+      <enclosure url="https://bengals2bowl.github.io/ib-448bec2026/audio/2026-12-18.mp3" length="2332800" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Industry Brief: Thursday, December 17, 2026</title>
       <description>Microsoft raises AI credit pack prices and drops partner margin, Anthropic opens a reseller channel, Nvidia reportedly pauses China chip shipments, and MSP leaders on AI pricing.</description>
       <pubDate>Thu, 17 Dec 2026 11:00:00 +0000</pubDate>
@@ -241,14 +249,6 @@
       <pubDate>Thu, 19 Nov 2026 11:00:00 +0000</pubDate>
       <guid isPermaLink="false">industry-brief-2026-11-19</guid>
       <enclosure url="https://bengals2bowl.github.io/ib-448bec2026/audio/2026-11-19.mp3" length="2259360" type="audio/mpeg"/>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>The Industry Brief: Wednesday, November 18, 2026</title>
-      <description>Nvidia CEO exit and earnings, new chip export rule, Apple outage, California suit against OpenAI, Anthropic IPO, ScreenConnect update, Puppet KEV.</description>
-      <pubDate>Wed, 18 Nov 2026 11:00:00 +0000</pubDate>
-      <guid isPermaLink="false">industry-brief-2026-11-18</guid>
-      <enclosure url="https://bengals2bowl.github.io/ib-448bec2026/audio/2026-11-18.mp3" length="1635264" type="audio/mpeg"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
