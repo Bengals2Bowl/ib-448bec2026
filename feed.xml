@@ -12,6 +12,14 @@
     <itunes:category text="Technology"/>
     <link>https://bengals2bowl.github.io/ib-448bec2026/</link>
     <item>
+      <title>The Industry Brief: Saturday, December 19, 2026</title>
+      <description>OpenAI's funding strain, what Copilot's 80 million users really means, Gartner on cloud capacity limits, Jabil's AI hardware boom, and Opti9's private cloud deal.</description>
+      <pubDate>Sat, 19 Dec 2026 11:00:00 +0000</pubDate>
+      <guid isPermaLink="false">industry-brief-2026-12-19</guid>
+      <enclosure url="https://bengals2bowl.github.io/ib-448bec2026/audio/2026-12-19.mp3" length="2410272" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Industry Brief: Friday, December 18, 2026</title>
       <description>IDC's techflation survey, Micron's record memory quarter, Accenture's managed services results, Microsoft's extended partner offers, and the Lutnick hearing on Nvidia chips.</description>
       <pubDate>Fri, 18 Dec 2026 11:00:00 +0000</pubDate>
@@ -241,14 +249,6 @@
       <pubDate>Fri, 20 Nov 2026 11:00:00 +0000</pubDate>
       <guid isPermaLink="false">industry-brief-2026-11-20</guid>
       <enclosure url="https://bengals2bowl.github.io/ib-448bec2026/audio/2026-11-20.mp3" length="2107584" type="audio/mpeg"/>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>The Industry Brief: Thursday, November 19, 2026</title>
-      <description>Industry Brief: ScreenConnect attacks on MSPs, N-able and Kaseya updates, Microsoft 365 outage cause, Citrix on Azure, Nvidia and chip export rules, Anthropic IPO.</description>
-      <pubDate>Thu, 19 Nov 2026 11:00:00 +0000</pubDate>
-      <guid isPermaLink="false">industry-brief-2026-11-19</guid>
-      <enclosure url="https://bengals2bowl.github.io/ib-448bec2026/audio/2026-11-19.mp3" length="2259360" type="audio/mpeg"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
