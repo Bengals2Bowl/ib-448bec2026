@@ -12,6 +12,14 @@
     <itunes:category text="Technology"/>
     <link>https://bengals2bowl.github.io/ib-448bec2026/</link>
     <item>
+      <title>The Industry Brief: Sunday, December 20, 2026</title>
+      <description>Microsoft ends on-premises volume discounts, Anthropic's chip financing, the Megaspeed export case, Zoom's new MSP program, and Koniag's incident response deal.</description>
+      <pubDate>Sun, 20 Dec 2026 11:00:00 +0000</pubDate>
+      <guid isPermaLink="false">industry-brief-2026-12-20</guid>
+      <enclosure url="https://bengals2bowl.github.io/ib-448bec2026/audio/2026-12-20.mp3" length="2490048" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Industry Brief: Saturday, December 19, 2026</title>
       <description>OpenAI's funding strain, what Copilot's 80 million users really means, Gartner on cloud capacity limits, Jabil's AI hardware boom, and Opti9's private cloud deal.</description>
       <pubDate>Sat, 19 Dec 2026 11:00:00 +0000</pubDate>
@@ -241,14 +249,6 @@
       <pubDate>Sat, 21 Nov 2026 11:00:00 +0000</pubDate>
       <guid isPermaLink="false">industry-brief-2026-11-21</guid>
       <enclosure url="https://bengals2bowl.github.io/ib-448bec2026/audio/2026-11-21.mp3" length="2342304" type="audio/mpeg"/>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>The Industry Brief: Friday, November 20, 2026</title>
-      <description>A VMware vCenter zero-day, new CISA exploited flaws, the Exchange Admin API deadline, AWS and Azure interconnect, an MSP acquisition, and Nvidia chip news.</description>
-      <pubDate>Fri, 20 Nov 2026 11:00:00 +0000</pubDate>
-      <guid isPermaLink="false">industry-brief-2026-11-20</guid>
-      <enclosure url="https://bengals2bowl.github.io/ib-448bec2026/audio/2026-11-20.mp3" length="2107584" type="audio/mpeg"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
