@@ -12,6 +12,14 @@
     <itunes:category text="Technology"/>
     <link>https://bengals2bowl.github.io/ib-448bec2026/</link>
     <item>
+      <title>The Industry Brief: Tuesday, December 22, 2026</title>
+      <description>Flat MSP pricing, AWS selling and leasing back data centers, Trane's cooling deal, Sela buying Revolgy, Anthropic's same-price models, and final passage of chip export controls.</description>
+      <pubDate>Tue, 22 Dec 2026 11:00:00 +0000</pubDate>
+      <guid isPermaLink="false">industry-brief-2026-12-22</guid>
+      <enclosure url="https://bengals2bowl.github.io/ib-448bec2026/audio/2026-12-22.mp3" length="2252592" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>The Industry Brief: Monday, December 21, 2026</title>
       <description>A payment processor outage, AWS support plan changes, AI chip export checks, Microsoft's quantum deadline, Google's cheaper model, and a ServiceNow deal.</description>
       <pubDate>Mon, 21 Dec 2026 11:00:00 +0000</pubDate>
@@ -241,14 +249,6 @@
       <pubDate>Mon, 23 Nov 2026 11:00:00 +0000</pubDate>
       <guid isPermaLink="false">industry-brief-2026-11-23</guid>
       <enclosure url="https://bengals2bowl.github.io/ib-448bec2026/audio/2026-11-23.mp3" length="1717920" type="audio/mpeg"/>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>The Industry Brief: Sunday, November 22, 2026</title>
-      <description>Nvidia subpoena and CEO change, a chip export rule correction, ScreenConnect campaign update, AWS and Azure Interconnect, and Microsoft 365 admin deadlines.</description>
-      <pubDate>Sun, 22 Nov 2026 11:00:00 +0000</pubDate>
-      <guid isPermaLink="false">industry-brief-2026-11-22</guid>
-      <enclosure url="https://bengals2bowl.github.io/ib-448bec2026/audio/2026-11-22.mp3" length="1443888" type="audio/mpeg"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
